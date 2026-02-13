@@ -1,0 +1,13 @@
+.InfoBox {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;      
+    justify-content: center;  
+    text-align: center;
+}
+
+.cardContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
